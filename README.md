@@ -1,3 +1,4 @@
+![中文展示图](https://raw.githubusercontent.com/ghmumuyuki/AO3-First-Tag-Filter-Blocker/38a31eb5f4a70a316c5a952acdb324733bdb6d39/images/IMG_20261231_002103.jpg)
 First Tag Filter & Blocker 是一款专为 Archive of Our Own 设计的浏览器扩展。
 
 在 AO3 搜索时，经常会遇到喜欢的角色或 CP 只是作为配角出现在 tag 列表。本插件通过首位有效标签过滤与多层级屏蔽，帮你精准找到自推中心向的作品。
@@ -30,7 +31,7 @@ First Tag Filter & Blocker 是一款专为 Archive of Our Own 设计的浏览器
 所有过滤词、屏蔽列表及设置均存储在浏览器的本地存储（LocalStorage）中。扩展不收集、不上传任何个人数据。
 
 ---
-
+![English Preview](https://raw.githubusercontent.com/ghmumuyuki/AO3-First-Tag-Filter-Blocker/38a31eb5f4a70a316c5a952acdb324733bdb6d39/images/IMG_20261231_220238.jpg)
 First Tag Filter & Blocker is a browser extension designed specifically for Archive of Our Own.
 
 When searching on AO3, you may often find works where your favorite characters or ships appear only as supporting characters in the tag list. This extension helps you find works centered on your favorite characters or ships more precisely through first effective tag filtering and a multi-level blocking system.
