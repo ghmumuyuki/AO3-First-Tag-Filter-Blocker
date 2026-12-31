@@ -1,8 +1,10 @@
 // ==UserScript==
-// @name         AO3 First Tag Filter & Blocker
+// @name         First Tag Filter & Blocker
 // @namespace    https://greasyfork.org/userscripts/ao3-first-tag-filter
 // @version      2.1.2
-// @description  First Tag filtering, manual exclusion, auto-hide rules and automatic refill for Archive of Our Own.
+// @description  A browser extension for AO3 with bulk excluded-Tag addition, multi-level blocking, custom keywords, and a first-tag filter for your favorite character.
+// @name:zh-CN   AO3 首位 Tag 过滤器 & 屏蔽助手
+// @description:zh-CN 专为 Archive of Our Own (AO3) 设计的浏览器扩展，支持批量添加排除 Tag，屏蔽任意 Tag、作品、作者、Fandom、关系、角色和自定义关键词，同时具备家产必须位于配料表第一顺位的限位器功能。
 // @match        *://archiveofourown.org/*
 // @match        *://www.archiveofourown.org/*
 // @run-at       document-idle
